@@ -8,6 +8,7 @@
 
 ## Choosen techologies
 * Application will be written in C++11
+* Expression parser library - Exprtk
 * Plot expressions in GNU plot
 * GUI will be implemented in Qt
 * Developers will use QtCreator to maintain project settings
