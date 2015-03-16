@@ -5,6 +5,7 @@
 * Allow user to define max. 5 constraints
 * Plot set expression and Pareto-optimized solution vector
 * (additionally) create GUI
+
 ## Choosen techologies
 * Application will be written in C++11
 * Plot expressions in GNU plot
