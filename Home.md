@@ -7,7 +7,7 @@
 * Create GUI
 
 ## Choosen techologies
-* -Application will be written in C++11- (to use it we need to compile MathGL lib with proper flag)
+* ~~Application will be written in C++11~~ (to use it we need to compile MathGL lib with proper flag)
 * Expression parser library - Exprtk
 * Plot expressions in MathGL
 * GUI will be implemented in Qt
