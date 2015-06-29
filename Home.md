@@ -7,8 +7,8 @@
 * Create GUI
 
 ## Choosen techologies
-* Application will be written in C++11
+* Application written in C++11
 * Expression parser library - Exprtk
 * Plot expressions in MathGL
-* GUI will be implemented in Qt
-* Developers will use QtCreator to maintain project settings
+* GUI implemented in Qt
+* QtCreator to maintain project settings
